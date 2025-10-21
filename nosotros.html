@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>KARENZA-Nosotros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="nosotros.css">
+    <style>
+        
+       
+    </style>
+</head>
+
+<body>
+    <div id="contenedor">
+
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="container-fluid">
+
+                    <a class="navbar-brand me-4" href="index.html">
+                        <img src="logo.png" alt="Logo KARENZA" class="d-inline-block align-text-top me-2"> 
+                        KARENZA
+                    </a>
+
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Inicio</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">Colección</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="mujer.html">Moda</a></li>
+                                    <li><a class="dropdown-item" href="rebajas.html">Rebajas</a></li>
+                                    <li><a class="dropdown-item" href="nuevos.html">Nuevos</a></li>
+                                    <li><a class="dropdown-item" href="verano.html">Verano</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="nosotros.html">Nosotros</a>
+                            </li>
+                            <!--<li class="nav-item">
+                                <a class="nav-link" href="carrito.html">Carrito</a>
+                            </li>-->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">Redes Sociales</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://www.instagram.com/rr_karenza25/"
+                                            target="_blank">Instagram</a></li>
+                                    <li><a class="dropdown-item" href="https://www.facebook.com/share/179CTAyBGL/"
+                                            target="_blank">Facebook</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                            Iniciar Sesión
+                        </button>
+                    </div>
+                </div>
+            </nav>
+
+            <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="myModalLabel">Inicio Sesión</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form action="/action_page.php">
+                                <div class="mb-3 mt-3">
+                                    <label for="email" class="form-label">Email:</label>
+                                    <input type="email" class="form-control" id="email" placeholder="Ingresa tu email" name="email">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="pwd" class="form-label">Contraseña:</label>
+                                    <input type="password" class="form-control" id="pwd" placeholder="Ingresa tu contraseña" name="pswd">
+                                </div>
+                                <div class="form-check mb-3">
+                                    <input class="form-check-input" type="checkbox" name="remember" id="rememberCheck">
+                                    <label class="form-check-label" for="rememberCheck">Recordarme</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Entrar</button>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <nav id="eslogan-banner">
+            <p class="mb-0 py-1"><i><strong class="text-dark">KARENZA MODE</strong> — TU ESTILO ESTÁ A PUNTO DE CAMBIAR.</i></p>
+        </nav>
+
+        <div id="main-content" class="row g-0">
+
+            <aside class="col-12 col-lg-3 p-4">
+                <h5 class="text-primary border-bottom pb-2 mb-3">Información de Contacto</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><strong>Ubicación:</strong> Ciudad Valles. S.L.P. Infonavit1 Pasaje Apolo #216</li>
+                    <li class="mb-2"><strong>Dirección Postal:</strong> Infonavit1 Pasaje Apolo #216 C.P.79040</li>
+                    <li class="mb-2"><strong>Teléfono:</strong> 481-140-9285 (Lun-Vie, 8am-4pm).</li>
+                    <li class="mb-2"><strong>Email:</strong> <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox?compose=DmwnWstsCwTLJFmqmnhpWQspfgdwqfgZZXqXcdSqTPhMDjgvQlwhgbxZbjJGLmRkMmDTCjDlNSsb">Karenzadrr@gmail.com</a></li>
+                </ul>
+                <div class="d-grid gap-2 mt-4">
+                    <a href="preguntas.html" class="btn btn-outline-secondary">Ver Preguntas Frecuentes</a>
+                    <a href="mision.html" class="btn btn-outline-secondary">Nuestra Misión</a>
+                </div>
+            </aside>
+
+            <section class="col-12 col-lg-9 p-4">
+                <h1 class="mb-4 display-4 text-center text-secondary">Sobre KARENZA MODE</h1>
+
+                <div class="row align-items-center mb-5">
+                    <div class="col-md-6">
+                        <p class="lead">Nacimos de la pasión por la moda que empodera y la creencia de que cada persona merece expresar su estilo de manera auténtica y accesible.</p>
+                        <p>En KARENZA, no solo vendemos ropa, sino piezas cuidadosamente seleccionadas que cuentan una historia y te ayudan a redefinir tu guardarropa con confianza. Nuestro compromiso es con la calidad, el diseño y, sobre todo, contigo.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="equipo.png" class="img-fluid rounded shadow-sm mt-3 mt-md-0" alt="Equipo KARENZA MODE">
+                    </div>
+                </div>
+
+                <h2 class="text-center text-primary mb-4 border-top pt-3">Nuestros Valores</h2>
+                <div class="row text-center">
+                    <div class="col-md-4 mb-3">
+                        <i class="bi bi-heart-fill display-5 text-danger"></i>
+                        <h5 class="mt-2">Pasión</h5>
+                        <p class="small">Amamos lo que hacemos. Cada prenda es elegida con el corazón.</p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="bi bi-stars display-5 text-warning"></i>
+                        <h5 class="mt-2">Calidad</h5>
+                        <p class="small">Ofrecemos durabilidad y diseño que perdura en el tiempo.</p>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <i class="bi bi-people-fill display-5 text-success"></i>
+                        <h5 class="mt-2">Inclusión</h5>
+                        <p class="small">Moda para todos. Celebramos cada cuerpo y cada estilo.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <div class="container">
+                <p class="mb-1">&copy; 2025 KARENZA MODE - Todos los derechos reservados.</p>
+                <p class="mb-0">Contáctenos en <a href="mailto:Karenzadrr@gmail.com" class="text-white text-decoration-none">Karenzadrr@gmail.com</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>

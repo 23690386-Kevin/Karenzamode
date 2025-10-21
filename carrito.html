@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>KARENZA-Carrito</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        #contenedor {
+            width: 100%;
+        }
+
+        header {
+            width: 100%;
+            height: 15vh;
+        }
+
+        #logo {
+            background-color: rgb(248, 249, 250);
+            width: 20%;
+            height: 100%;
+            float: left;
+        }
+
+        #slogan {
+            background-color: rgb(255, 255, 255);
+            width: 80%;
+            height: 100%;
+            float: left;
+        }
+
+        nav {
+            clear: both;
+            background-color: rgb(255, 255, 255);
+            padding: 5px;
+            text-align: center;
+        }
+
+        aside {
+            background-color: rgb(248, 249, 250);
+            width: 20%;
+            height: 60vh;
+            float: left;
+        }
+
+        section {
+            background-color: rgb(233, 226, 226);
+            width: 80%;
+            height: 60vh;
+            float: right
+        }
+
+        footer {
+            clear: both;
+            background-color: rgb(31, 29, 29);
+            color: white;
+            text-align: center;
+            padding: 11px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="contenedor">
+        <header class="navbar navbar-expand-sm bg-light navbar-ligth">
+            <div id="logo">
+                <img src="logo.png" width="100%" height="100%">
+            </div>
+            <div class="container-fluid">
+                <a class="navbar-brand" href="logo.png">Logo</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button"
+                                data-bs-toggle="dropdown">Coleccion</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="mujer.html">Moda</a></li>
+                                <li><a class="dropdown-item" href="rebajas.html">Rebajas</a></li>
+                                <li><a class="dropdown-item" href="nuevos.html">Nuevos</a></li>
+                                <li><a class="dropdown-item" href="verano.html">Verano</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="carrito.html">Carrito</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Redes
+                                Sociales</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item"
+                                        href="https://www.instagram.com/rr_karenza25/"target="_blank">Instagram</a>
+                                </li>
+                                <li><a class="dropdown-item"
+                                        href="https://www.facebook.com/share/179CTAyBGL/"target="_blank">Facebook</a></li>
+                                <!--<li><a class="dropdown-item" href="https://www.pepsi.es/">Pepsi</a></li>-->
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="container mt-3">
+                <h3> </h3>
+                <p> </p>
+
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">
+                    Iniciar Sesion
+                </button>
+            </div>
+
+            <!-- The Modal -->
+            <div class="modal" id="myModal">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+
+                        <!-- Modal Header -->
+                        <div class="modal-header">
+                            <h4 class="modal-title">Inicio Sesion</h4>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+
+                        <!-- Modal body -->
+                        <div class="modal-body">
+                            <div class="container mt-3">
+                                <h2>Ingresa tus datos</h2>
+                                <form action="/action_page.php">
+                                    <div class="mb-3 mt-3">
+                                        <label for="email">Email:</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Enter email"
+                                            name="email">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="pwd">Password:</label>
+                                        <input type="password" class="form-control" id="pwd"
+                                            placeholder="Enter password" name="pswd">
+                                    </div>
+                                    <div class="form-check mb-3">
+                                        <label class="form-check-label">
+                                            <input class="form-check-input" type="checkbox" name="remember"> Remember me
+                                        </label>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Submit</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Modal footer -->
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </header>
+        <nav id="eslogan-banner">
+            
+            <p class="mb-0 py-1"><i><strong class="text-dark">KARENZA MODE</strong> — TU ESTILO ESTÁ A PUNTO DE CAMBIAR.</i></p>
+        </nav>
+        
+
+        <aside style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+            <!--<p>Nos encontramos en: Leader Distribution Systems, 1556-1568 Putney Road, Brattleboro, Vermont 05301.</p>
+      <p>Dirección postal: Leader Distribution Systems PO Box 8285 Brattleboro, VT 05304</p>
+      <p>No dude en comunicarse con nosotros por teléfono entre las 8 y las 4 de lunes a viernes al:
+        802-254-6093</p>-->
+        </aside>
+
+        <section style="text-align: center; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+
+            <!--<video width="645" height="400" controls>
+        <source src="videopep.mp4" type="video/mp4">
+        Tu navegador no soporta la etiqueta de video.
+      </video>-->
+        </section>
+
+        <footer>
+<p>&copy; 2025 KARENZA - Todos los derechos reservados.</p>
+            <p>Contáctenos en <a href="mailto:Karenzadrr@gmail.com" class="text-white">Karenzadrr@gmail.com</a></p>
+        </footer>
+    </div>
+</body>
+
+</html>

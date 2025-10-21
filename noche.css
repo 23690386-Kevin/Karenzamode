@@ -1,0 +1,44 @@
+body {
+            margin: 0;
+            padding: 0;
+        }
+
+
+        #contenedor {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .slogan-banner{
+            background-color: rgb(190, 199, 219);
+            color: #212529;
+        }
+    
+        main {
+            flex: 1;
+            display: flex;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+            font-size: 0.9rem;
+            margin-top: auto;
+            
+        }
+
+
+
+        aside {
+            background-color: #ebf5ee;
+            width: 25%;
+            padding: 1rem;
+        }
+
+        section {
+            background-color: #ffffff;
+            width: 75%;
+            padding: 1rem;
+        }
